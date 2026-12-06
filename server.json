@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-gcc-esg-ghg-ifrs-s2",
+  "description": "MENA ESG/GHG Scope 1/2/3 & IFRS S2 carbon engine (UAE Law 11/2024, Tadawul, Egypt FRA) MCP",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-gcc-esg-ghg-ifrs-s2",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

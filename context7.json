@@ -1,0 +1,19 @@
+{
+  "projectTitle": "NBrain MENA ESG, Carbon Accounting & IFRS S2 SDK (UAE Climate Law 11/2024, Tadawul, FRA 108) + MCP",
+  "description": "Zero-dependency Decimal Python SDK & MCP server for MENA corporate GHG Protocol Scope 1, 2 & 3 carbon accounting and IFRS S2 intensity reporting across 8 Arab national electricity grids (Saudi Tadawul ESG, UAE Federal Decree-Law No. 11 of 2024, Egypt FRA Decree 108 / EGX, Qatar, Oman, Bahrain, Kuwait, Jordan).",
+  "folders": [
+    "src",
+    "paper",
+    "docs"
+  ],
+  "excludeFolders": [
+    "dist",
+    "build",
+    "__pycache__"
+  ],
+  "rules": [
+    "Use exact Decimal / Fraction arithmetic for all monetary and cadastral computations.",
+    "Never upload private clinical or financial records to external third-party servers.",
+    "Verify every change with python -m unittest discover -s tests -v."
+  ]
+}
